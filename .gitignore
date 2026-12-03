@@ -1,0 +1,11 @@
+# Vrais retours utilisateurs et synthèses : ne JAMAIS les versionner.
+# Seuls les dossiers vides restent dans Git (grâce à .gitkeep), pas leur contenu.
+retours/*
+!retours/.gitkeep
+syntheses/*
+!syntheses/.gitkeep
+
+# Système / éditeurs
+.DS_Store
+__pycache__/
+.claude/settings.local.json
